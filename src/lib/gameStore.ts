@@ -10,6 +10,7 @@ import type {
   LapCompletion,
   LapConfig,
   LapKind,
+  PlayerQuestionFeedback,
   PublicState,
   RaceEvent,
   RacePhase,
@@ -578,7 +579,11 @@ function getPlayerBuzzerStatus(
   return { status: 'idle', queuePos: null };
 }
 
-export function buildPublicState(playerId: string | null = null, role = 'public'): PublicState {
+export function buildPublicState(
+  playerId: string | null = null,
+  role = 'public',
+  includePlayerQuestion = true
+): PublicState {
   advanceTimedTransitions();
   const { state } = getStore();
   const now = Date.now();
@@ -725,13 +730,53 @@ export function buildPublicState(playerId: string | null = null, role = 'public'
       buzzerStatus: bzSt.status,
       buzzerQueuePos: bzSt.queuePos,
       question:
-        state.phase === 'racing' && !p.removed
+        includePlayerQuestion && state.phase === 'racing' && !p.removed
           ? sanitizeQuestionForPlayer(currentQ, p)
           : null
     };
   }
 
   return payload;
+}
+
+export function buildPlayerQuestionDeck(playerId: string): SanitizedQuestion[] {
+  const { state } = getStore();
+  const player = state.players[playerId];
+  if (!player || player.removed) {
+    throw new GameActionError(404, 'Player session not found.');
+  }
+
+  const cleanPlayer: PlayerRecord = {
+    ...player,
+    eliminatedOptions: [],
+    lockedOrderHints: []
+  };
+  return state.deck.map((question) => {
+    const sanitized = sanitizeQuestionForPlayer(question, cleanPlayer);
+    if (!sanitized) {
+      throw new GameActionError(500, 'Unable to load the race questions.');
+    }
+    return sanitized;
+  });
+}
+
+export function buildPlayerQuestionFeedback(
+  playerId: string
+): PlayerQuestionFeedback | null {
+  const { state } = getStore();
+  const player = state.players[playerId];
+  if (!player || player.removed) {
+    throw new GameActionError(404, 'Player session not found.');
+  }
+  if (state.phase !== 'racing') return null;
+
+  const question = sanitizeQuestionForPlayer(state.deck[player.currentIndex], player);
+  if (!question) return null;
+  return {
+    instanceId: question.instanceId,
+    eliminatedOptions: question.eliminatedOptions || [],
+    lockedHints: question.lockedHints || []
+  };
 }
 
 export class GameActionError extends Error {
@@ -945,7 +990,8 @@ export function submitPlayerAnswer(playerId: string, payload: { choice?: number;
     notifyListeners(store);
     return {
       correct: true,
-      state: buildPublicState(player.id, 'player')
+      state: buildPublicState(player.id, 'player', false),
+      questionFeedback: buildPlayerQuestionFeedback(player.id)
     };
   } else {
     player.pitCount += 1;
@@ -956,7 +1002,8 @@ export function submitPlayerAnswer(playerId: string, payload: { choice?: number;
       correct: false,
       pitUntil: player.pitUntil,
       pitRemainingMs: PIT_DURATION_MS,
-      state: buildPublicState(player.id, 'player')
+      state: buildPublicState(player.id, 'player', false),
+      questionFeedback: buildPlayerQuestionFeedback(player.id)
     };
   }
 }

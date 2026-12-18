@@ -70,6 +70,12 @@ export interface SanitizedQuestion {
   lockedHints?: LockedOrderHint[];
 }
 
+export interface PlayerQuestionFeedback {
+  instanceId: string;
+  eliminatedOptions: number[];
+  lockedHints: LockedOrderHint[];
+}
+
 export interface LapCompletion {
   lap: number;
   lapName: string;

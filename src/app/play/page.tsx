@@ -1,12 +1,17 @@
 'use client';
 
-import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { F3Header } from '@/components/F3Header';
 import { LightsGantry } from '@/components/LightsGantry';
 import { postJson, useF3State } from '@/hooks/useF3State';
 import { formatDurationMs, lapKindLabel } from '@/lib/format';
-import type { LapCompletion, PublicState, SanitizedQuestion } from '@/lib/types';
+import type {
+  LapCompletion,
+  PlayerQuestionFeedback,
+  PublicState,
+  SanitizedQuestion
+} from '@/lib/types';
 
 interface JoinResponse {
   playerId: string;
@@ -16,6 +21,7 @@ interface JoinResponse {
 interface AnswerResponse {
   correct: boolean;
   pitUntil?: number;
+  questionFeedback: PlayerQuestionFeedback | null;
   state: PublicState;
 }
 
@@ -29,6 +35,10 @@ function PlayClient() {
 
   const [playerId, setPlayerId] = useState<string | null>(null);
   const [hydratedStorage, setHydratedStorage] = useState(false);
+  const [questionDeck, setQuestionDeck] = useState<SanitizedQuestion[]>([]);
+  const [questionFeedback, setQuestionFeedback] = useState<PlayerQuestionFeedback | null>(null);
+  const [deckError, setDeckError] = useState('');
+  const [deckLoading, setDeckLoading] = useState(false);
 
   useEffect(() => {
     try {
@@ -42,6 +52,39 @@ function PlayClient() {
   }, [storageKey]);
 
   const { state, setState, refresh } = useF3State('player', hydratedStorage ? playerId : null);
+
+  const loadQuestionDeck = useCallback(async (id: string) => {
+    setDeckLoading(true);
+    setDeckError('');
+    try {
+      const response = await fetch(`/api/player/deck?playerId=${encodeURIComponent(id)}`, {
+        cache: 'no-store'
+      });
+      const data = (await response.json()) as {
+        questions?: SanitizedQuestion[];
+        questionFeedback?: PlayerQuestionFeedback | null;
+        error?: string;
+      };
+      if (!response.ok) throw new Error(data.error || 'Unable to load race questions.');
+      if (!Array.isArray(data.questions)) throw new Error('The race question list is invalid.');
+      setQuestionDeck(data.questions);
+      setQuestionFeedback(data.questionFeedback || null);
+    } catch (error) {
+      setDeckError(error instanceof Error ? error.message : 'Unable to load race questions.');
+    } finally {
+      setDeckLoading(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (hydratedStorage && playerId) {
+      void loadQuestionDeck(playerId);
+    } else {
+      setQuestionDeck([]);
+      setQuestionFeedback(null);
+      setDeckError('');
+    }
+  }, [hydratedStorage, playerId, loadQuestionDeck]);
 
   const [nameInput, setNameInput] = useState('');
   const [joinError, setJoinError] = useState('');
@@ -124,7 +167,20 @@ function PlayClient() {
     return () => clearInterval(id);
   }, [state?.phase, state?.buzzer?.step]);
 
-  const activeQuestion: SanitizedQuestion | null = state?.me?.question || null;
+  const cachedQuestion = state?.me ? questionDeck[state.me.currentIndex] || null : null;
+  const activeQuestion: SanitizedQuestion | null = cachedQuestion
+    ? {
+        ...cachedQuestion,
+        eliminatedOptions:
+          questionFeedback?.instanceId === cachedQuestion.instanceId
+            ? questionFeedback.eliminatedOptions
+            : [],
+        lockedHints:
+          questionFeedback?.instanceId === cachedQuestion.instanceId
+            ? questionFeedback.lockedHints
+            : []
+      }
+    : null;
 
   const orderKey = activeQuestion
     ? `${activeQuestion.instanceId}-${(activeQuestion.lockedHints || []).length}`
@@ -176,6 +232,8 @@ function PlayClient() {
     try {
       const res = await postJson<JoinResponse>('/api/join', { name: trimmed });
       setPlayerId(res.playerId);
+      setQuestionDeck([]);
+      setQuestionFeedback(null);
       try {
         sessionStorage.setItem(storageKey, res.playerId);
       } catch {
@@ -196,6 +254,7 @@ function PlayClient() {
         playerId,
         choice: choiceIdx
       });
+      setQuestionFeedback(res.questionFeedback);
       if (!res.correct && res.pitUntil) {
         setPitEndMs(res.pitUntil);
       }
@@ -216,6 +275,7 @@ function PlayClient() {
         playerId,
         order: orderDraft
       });
+      setQuestionFeedback(res.questionFeedback);
       if (!res.correct && res.pitUntil) {
         setLastOrderKey('');
         setPitEndMs(res.pitUntil);
@@ -605,7 +665,25 @@ function PlayClient() {
 
                 {answerError ? <div className="error-inline">{answerError}</div> : null}
               </div>
-            ) : null}
+            ) : (
+              <div className="card question-card" role={deckError ? 'alert' : 'status'}>
+                {deckError ? (
+                  <>
+                    <p className="error-inline">{deckError}</p>
+                    <button
+                      className="btn-secondary"
+                      disabled={deckLoading}
+                      onClick={() => playerId && void loadQuestionDeck(playerId)}
+                      type="button"
+                    >
+                      {deckLoading ? 'Loading questions...' : 'Retry loading questions'}
+                    </button>
+                  </>
+                ) : (
+                  <p className="phone-sub">Loading your next question...</p>
+                )}
+              </div>
+            )}
 
             {lapOverlay ? (
               <div className="lap-complete-toast">
