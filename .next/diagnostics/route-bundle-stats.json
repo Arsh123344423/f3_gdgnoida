@@ -1,0 +1,66 @@
+[
+  {
+    "route": "/host",
+    "firstLoadUncompressedJsBytes": 494574,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/2rol5hdb04ia4.js",
+      ".next/static/chunks/34pze_pojxv02.js",
+      ".next/static/chunks/3b2e2hlmp0878.js",
+      ".next/static/chunks/40k4_qi_sfb_2.js",
+      ".next/static/chunks/37xfr19gc57jj.js",
+      ".next/static/chunks/3xqkqqn90049a.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/screen",
+    "firstLoadUncompressedJsBytes": 485888,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/1tqr7obmmhdna.js",
+      ".next/static/chunks/3b2e2hlmp0878.js",
+      ".next/static/chunks/40k4_qi_sfb_2.js",
+      ".next/static/chunks/37xfr19gc57jj.js",
+      ".next/static/chunks/3xqkqqn90049a.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/play",
+    "firstLoadUncompressedJsBytes": 485297,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0jxr1kxa6aocd.js",
+      ".next/static/chunks/3b2e2hlmp0878.js",
+      ".next/static/chunks/40k4_qi_sfb_2.js",
+      ".next/static/chunks/37xfr19gc57jj.js",
+      ".next/static/chunks/3xqkqqn90049a.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 458834,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/3b2e2hlmp0878.js",
+      ".next/static/chunks/40k4_qi_sfb_2.js",
+      ".next/static/chunks/37xfr19gc57jj.js",
+      ".next/static/chunks/3xqkqqn90049a.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 458834,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/3b2e2hlmp0878.js",
+      ".next/static/chunks/40k4_qi_sfb_2.js",
+      ".next/static/chunks/37xfr19gc57jj.js",
+      ".next/static/chunks/3xqkqqn90049a.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  }
+]

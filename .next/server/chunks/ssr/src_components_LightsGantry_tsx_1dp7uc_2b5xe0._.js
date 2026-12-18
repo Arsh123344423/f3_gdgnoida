@@ -1,0 +1,3 @@
+module.exports=[12077,a=>{"use strict";var b=a.i(87924);a.s(["f",0,function({lightsLit:a,size:c="compact"}){return(0,b.jsx)("div",{className:`lights-gantry ${"xl"===c?"xl":""}`,"aria-label":`Start lights ${a} of 5`,children:[1,2,3,4,5].map(d=>(0,b.jsxs)("div",{className:`light-pod ${d<=a?"lit":""}`,children:["xl"===c?(0,b.jsx)("div",{className:"light-bulb"}):null,(0,b.jsx)("div",{className:"light-bulb active"})]},d))})}])}];
+
+//# sourceMappingURL=src_components_LightsGantry_tsx_1dp7uc_2b5xe0._.js.map

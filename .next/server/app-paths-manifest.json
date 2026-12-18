@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/answer/route": "app/api/answer/route.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/auth/session/route": "app/api/auth/session/route.js",
+  "/api/buzzer/press/route": "app/api/buzzer/press/route.js",
+  "/api/events/route": "app/api/events/route.js",
+  "/api/host/advance/route": "app/api/host/advance/route.js",
+  "/api/host/buzzer-judge/route": "app/api/host/buzzer-judge/route.js",
+  "/api/host/config/route": "app/api/host/config/route.js",
+  "/api/host/message/route": "app/api/host/message/route.js",
+  "/api/host/moderate-player/route": "app/api/host/moderate-player/route.js",
+  "/api/host/remove-player/route": "app/api/host/remove-player/route.js",
+  "/api/join/route": "app/api/join/route.js",
+  "/api/network-info/route": "app/api/network-info/route.js",
+  "/api/qr/route": "app/api/qr/route.js",
+  "/api/state/route": "app/api/state/route.js",
+  "/host/page": "app/host/page.js",
+  "/page": "app/page.js",
+  "/play/page": "app/play/page.js",
+  "/screen/page": "app/screen/page.js"
+}

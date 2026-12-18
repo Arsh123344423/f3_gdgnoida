@@ -1,0 +1,11 @@
+{
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/auth/session/route": "app/api/auth/session/route.js",
+  "/api/events/route": "app/api/events/route.js",
+  "/api/network-info/route": "app/api/network-info/route.js",
+  "/api/qr/route": "app/api/qr/route.js",
+  "/api/state/route": "app/api/state/route.js",
+  "/host/page": "app/host/page.js",
+  "/play/page": "app/play/page.js",
+  "/screen/page": "app/screen/page.js"
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/components/LightsGantry.tsx"],"sourcesContent":["import React from 'react';\n\ninterface LightsGantryProps {\n  lightsLit: number;\n  size?: 'compact' | 'xl';\n}\n\nexport function LightsGantry({ lightsLit, size = 'compact' }: LightsGantryProps) {\n  return (\n    <div className={`lights-gantry ${size === 'xl' ? 'xl' : ''}`} aria-label={`Start lights ${lightsLit} of 5`}>\n      {[1, 2, 3, 4, 5].map((idx) => (\n        <div key={idx} className={`light-pod ${idx <= lightsLit ? 'lit' : ''}`}>\n          {size === 'xl' ? <div className=\"light-bulb\" /> : null}\n          <div className=\"light-bulb active\" />\n        </div>\n      ))}\n    </div>\n  );\n}\n"],"names":["LightsGantry","lightsLit","size","className","map","idx"],"mappings":"4BAOO,SAAsB,AAAbA,WAAeC,CAAS,MAAEC,EAAO,SAAS,CAAqB,EAC7E,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,UAAW,CAAC,cAAc,EAAW,OAATD,EAAgB,KAAO,GAAA,CAAI,CAAE,aAAY,CAAC,aAAa,EAAED,EAAU,KAAK,CAAC,UACvG,CAAC,EAAG,EAAG,EAAG,EAAG,EAAE,CAACG,GAAG,CAAC,AAACC,GACpB,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAcF,UAAW,CAAC,UAAU,EAAEE,GAAOJ,EAAY,MAAQ,GAAA,CAAI,WAC1D,OAATC,EAAgB,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,UAAU,eAAkB,KAClD,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,wBAFPE,KAOlB"}},
+    {"offset": {"line": 0, "column": 426}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
