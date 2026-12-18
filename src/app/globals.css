@@ -1107,15 +1107,142 @@ a:focus-visible {
 
 .podium-step.p1 {
   min-height: 220px;
-  border-color: var(--accent-blue);
+  border-color: var(--accent-amber);
 }
 
 .podium-step.p2 {
   min-height: 175px;
+  border-color: #c5c9d2;
 }
 
 .podium-step.p3 {
   min-height: 145px;
+  border-color: #c98658;
+}
+
+.podium-celebration {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 12px 8px 8px;
+}
+
+.podium-confetti {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.podium-confetti span {
+  position: absolute;
+  width: 6px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--accent-amber);
+  opacity: 0.85;
+  animation: podium-confetti-fall 3.8s linear infinite;
+}
+
+.podium-confetti span:nth-child(4n + 1) {
+  background: var(--accent-red);
+}
+
+.podium-confetti span:nth-child(4n + 2) {
+  background: var(--accent-blue);
+}
+
+.podium-confetti span:nth-child(4n + 3) {
+  background: var(--accent-green);
+}
+
+.podium-heading,
+.podium-grid,
+.podium-runners-up {
+  position: relative;
+  z-index: 1;
+}
+
+.podium-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.podium-title {
+  font-size: 52px;
+  margin: 0;
+  text-shadow: 0 0 32px rgba(251, 188, 4, 0.18);
+}
+
+.podium-rank {
+  font-size: 36px;
+  color: #c5c9d2;
+}
+
+.podium-step.p1 .podium-rank {
+  color: var(--accent-amber);
+}
+
+.podium-step.p3 .podium-rank {
+  color: #c98658;
+}
+
+.podium-runners-up {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.podium-runner {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: rgba(14, 16, 21, 0.88);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.podium-runner-rank {
+  color: var(--text-secondary);
+  font-size: 24px;
+}
+
+.podium-runner strong {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.podium-runner-score {
+  margin-left: auto;
+  color: var(--text-secondary);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+@keyframes podium-confetti-fall {
+  from {
+    transform: translateY(-20px) rotate(0deg);
+  }
+  to {
+    transform: translateY(420px) rotate(540deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .podium-confetti span {
+    animation: none;
+  }
 }
 
 /* Player Phone */

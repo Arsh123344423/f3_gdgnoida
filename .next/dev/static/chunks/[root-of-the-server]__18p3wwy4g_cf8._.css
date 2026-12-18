@@ -1506,16 +1506,142 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
 }
 
 .podium-step.p1 {
-  border-color: var(--accent-blue);
+  border-color: var(--accent-amber);
   min-height: 220px;
 }
 
 .podium-step.p2 {
+  border-color: #c5c9d2;
   min-height: 175px;
 }
 
 .podium-step.p3 {
+  border-color: #c98658;
   min-height: 145px;
+}
+
+.podium-celebration {
+  isolation: isolate;
+  flex-direction: column;
+  gap: 18px;
+  padding: 12px 8px 8px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.podium-confetti {
+  z-index: 0;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.podium-confetti span {
+  background: var(--accent-amber);
+  opacity: .85;
+  border-radius: 2px;
+  width: 6px;
+  height: 12px;
+  animation: 3.8s linear infinite podium-confetti-fall;
+  position: absolute;
+}
+
+.podium-confetti span:nth-child(4n+1) {
+  background: var(--accent-red);
+}
+
+.podium-confetti span:nth-child(4n+2) {
+  background: var(--accent-blue);
+}
+
+.podium-confetti span:nth-child(4n+3) {
+  background: var(--accent-green);
+}
+
+.podium-heading, .podium-grid, .podium-runners-up {
+  z-index: 1;
+  position: relative;
+}
+
+.podium-heading {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  display: flex;
+}
+
+.podium-title {
+  text-shadow: 0 0 32px #fbbc042e;
+  margin: 0;
+  font-size: 52px;
+}
+
+.podium-rank {
+  color: #c5c9d2;
+  font-size: 36px;
+}
+
+.podium-step.p1 .podium-rank {
+  color: var(--accent-amber);
+}
+
+.podium-step.p3 .podium-rank {
+  color: #c98658;
+}
+
+.podium-runners-up {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  display: grid;
+}
+
+.podium-runner {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: #0e1015e0;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px 16px;
+  display: flex;
+}
+
+.podium-runner-rank {
+  color: var(--text-secondary);
+  font-size: 24px;
+}
+
+.podium-runner strong {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.podium-runner-score {
+  color: var(--text-secondary);
+  white-space: nowrap;
+  margin-left: auto;
+  font-size: 12px;
+}
+
+@keyframes podium-confetti-fall {
+  from {
+    transform: translateY(-20px) rotate(0);
+  }
+
+  to {
+    transform: translateY(420px) rotate(540deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .podium-confetti span {
+    animation: none;
+  }
 }
 
 .phone-root {

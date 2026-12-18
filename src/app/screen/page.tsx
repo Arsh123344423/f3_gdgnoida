@@ -4,11 +4,13 @@ import React, { useEffect, useRef, useState } from 'react';
 import { AccessGate } from '@/components/AccessGate';
 import { F3Header } from '@/components/F3Header';
 import { LightsGantry } from '@/components/LightsGantry';
+import { useRaceLights } from '@/hooks/useRaceLights';
 import { useF3State } from '@/hooks/useF3State';
 import { formatDurationMs, lapKindLabel } from '@/lib/format';
 
 function ScreenContent() {
   const { state } = useF3State('screen');
+  const lightsLit = useRaceLights(state);
   const [qrSvg, setQrSvg] = useState<string>('');
   const [joinUrlLabel, setJoinUrlLabel] = useState<string>('Loading join link...');
   const [showGoFlash, setShowGoFlash] = useState(false);
@@ -91,7 +93,8 @@ function ScreenContent() {
     }
   }
 
-  const podiumTop3 = (state?.standings || []).slice(0, 3);
+  const podiumTopFive = (state?.standings || []).slice(0, 5);
+  const podiumTop3 = podiumTopFive.slice(0, 3);
   const podiumOrder = [podiumTop3[1], podiumTop3[0], podiumTop3[2]].filter(Boolean);
 
   const clockLabelOverride = phase === 'buzzer' ? 'Question' : 'Race clock';
@@ -195,9 +198,9 @@ function ScreenContent() {
         {phase === 'lights' ? (
           <section className="lights-stage">
             <div className="prompt-caret">&gt; Formation complete — watch the gantry</div>
-            <LightsGantry lightsLit={state?.lightsLit ?? 0} size="xl" />
+            <LightsGantry lightsLit={lightsLit} size="xl" />
             <h1 className="display-italic" style={{ fontSize: 52, margin: 0 }}>
-              {state?.lightsLit === 5 ? 'HOLD...' : `LIGHT ${state?.lightsLit ?? 0} OF 5`}
+              {lightsLit === 5 ? 'HOLD...' : `LIGHT ${lightsLit} OF 5`}
             </h1>
           </section>
         ) : null}
@@ -707,21 +710,25 @@ function ScreenContent() {
         ) : null}
 
         {phase === 'podium' && state ? (
-          <section style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-            <div
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'flex-end',
-                flexWrap: 'wrap',
-                gap: 12
-              }}
-            >
+          <section className="podium-celebration">
+            <div className="podium-confetti" aria-hidden="true">
+              {Array.from({ length: 36 }, (_, idx) => (
+                <span
+                  key={idx}
+                  style={{
+                    left: `${(idx * 37) % 98}%`,
+                    top: `${-16 - (idx % 5) * 18}px`,
+                    animationDelay: `${-((idx % 12) * 0.28)}s`
+                  }}
+                />
+              ))}
+            </div>
+            <div className="podium-heading">
               <div>
                 <div className="prompt-caret">
                   &gt; {bz?.ran ? 'GDG Noida · Buzzer final' : 'GDG Noida · Data & AI Quiz Race'}
                 </div>
-                <h1 className="display-italic" style={{ fontSize: 52, margin: 0 }}>
+                <h1 className="display-italic podium-title">
                   PODIUM
                 </h1>
               </div>
@@ -754,15 +761,7 @@ function ScreenContent() {
                   const rankClass = s.pos === 1 ? 'p1' : s.pos === 2 ? 'p2' : 'p3';
                   return (
                     <div key={s.id} className={`card podium-step ${rankClass}`}>
-                      <div
-                        className="display-italic"
-                        style={{
-                          fontSize: 36,
-                          color: s.pos === 1 ? 'var(--accent-blue)' : 'var(--text-secondary)'
-                        }}
-                      >
-                        P{s.pos}
-                      </div>
+                      <div className="display-italic podium-rank">P{s.pos}</div>
                       <span
                         className={`driver-code ${s.pos === 1 ? 'p1' : ''}`}
                         style={{ fontSize: 16, padding: '5px 12px' }}
@@ -783,42 +782,24 @@ function ScreenContent() {
               )}
             </div>
 
-            <div className="card tower-card">
-              <div className="rail-label" style={{ marginBottom: 8 }}>
-                Full Classification
-              </div>
-              {state.standings.length === 0 ? (
-                <div style={{ color: 'var(--text-secondary)' }}>No racers joined.</div>
-              ) : (
-                state.standings.map((s) => (
-                  <div
-                    key={s.id}
-                    style={{
-                      display: 'flex',
-                      justifyContent: 'space-between',
-                      padding: '8px 0',
-                      borderTop: '1px solid var(--border-hairline)'
-                    }}
-                  >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                      <span className="mono" style={{ color: 'var(--text-muted)', width: 26 }}>
-                        P{s.pos}
-                      </span>
-                      <span className="driver-code">{codeOf(s)}</span>
-                      <span>{nameOf(s)}</span>
-                    </div>
-                    <div className="mono" style={{ fontSize: 12, color: 'var(--text-secondary)' }}>
+            {podiumTopFive.length > 3 ? (
+              <div className="podium-runners-up">
+                {podiumTopFive.slice(3).map((s) => (
+                  <div key={s.id} className="podium-runner">
+                    <span className="display-italic podium-runner-rank">P{s.pos}</span>
+                    <span className="driver-code">{codeOf(s)}</span>
+                    <strong>{nameOf(s)}</strong>
+                    <span className="mono podium-runner-score">
                       {bz?.ran
-                        ? `${s.buzzerScore} pts`
+                        ? `${s.buzzerScore} points`
                         : s.finished
                           ? formatDurationMs(s.finishTimeMs)
-                          : `${s.currentIndex}/${s.totalQuestions}`}{' '}
-                      · {s.pitCount} pit{s.pitCount === 1 ? '' : 's'}
-                    </div>
+                          : `${s.currentIndex}/${s.totalQuestions} Qs`}
+                    </span>
                   </div>
-                ))
-              )}
-            </div>
+                ))}
+              </div>
+            ) : null}
           </section>
         ) : null}
 

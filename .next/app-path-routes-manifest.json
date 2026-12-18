@@ -14,6 +14,7 @@
   "/api/host/remove-player/route": "/api/host/remove-player",
   "/api/join/route": "/api/join",
   "/api/network-info/route": "/api/network-info",
+  "/api/player/deck/route": "/api/player/deck",
   "/api/qr/route": "/api/qr",
   "/api/state/route": "/api/state",
   "/host/page": "/host",

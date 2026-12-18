@@ -617,6 +617,7 @@ export function buildPublicState(
     phase: state.phase,
     clockSeconds: Number(getClockSeconds(state).toFixed(1)),
     lightsLit: state.lightsLit,
+    lightsStartedAt: state.lightsStartedAt,
     buzzerEnabled: state.buzzerEnabled,
     lapsConfig: state.lapsConfig,
     totalLaps: state.lapsConfig.length,

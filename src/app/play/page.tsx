@@ -4,6 +4,7 @@ import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } fr
 import { useSearchParams } from 'next/navigation';
 import { F3Header } from '@/components/F3Header';
 import { LightsGantry } from '@/components/LightsGantry';
+import { useRaceLights } from '@/hooks/useRaceLights';
 import { postJson, useF3State } from '@/hooks/useF3State';
 import { formatDurationMs, lapKindLabel } from '@/lib/format';
 import type {
@@ -52,6 +53,7 @@ function PlayClient() {
   }, [storageKey]);
 
   const { state, setState, refresh } = useF3State('player', hydratedStorage ? playerId : null);
+  const lightsLit = useRaceLights(state);
 
   const loadQuestionDeck = useCallback(async (id: string) => {
     setDeckLoading(true);
@@ -427,9 +429,9 @@ function PlayClient() {
             }}
           >
             <div className="phone-caret">&gt; Fingers ready — wait for lights out</div>
-            <LightsGantry lightsLit={state?.lightsLit ?? 0} size="compact" />
+            <LightsGantry lightsLit={lightsLit} size="compact" />
             <div className="display-italic" style={{ fontSize: 34 }}>
-              {state?.lightsLit === 5 ? 'HOLD...' : 'ENGINES ON'}
+              {lightsLit === 5 ? 'HOLD...' : 'ENGINES ON'}
             </div>
             <p className="phone-sub">First question on GO</p>
           </section>

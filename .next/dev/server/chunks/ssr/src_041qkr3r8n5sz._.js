@@ -3181,6 +3181,7 @@ __turbopack_context__.s([
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
 'use client';
 ;
+const MIN_STATE_REFRESH_INTERVAL_MS = 3000;
 async function postJson(url, body = {}) {
     const res = await fetch(url, {
         method: 'POST',
@@ -3202,17 +3203,30 @@ function useF3State(role, playerId) {
     playerIdRef.current = playerId ?? null;
     const inFlightRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(false);
     const dirtyRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(false); // a refresh was requested while one was running
+    const pendingForceRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(false);
+    const lastRefreshAtRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(0);
     const seqRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(0); // sequence number of the latest request started
     const appliedRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(0); // sequence number of the newest state we have applied
-    const refresh = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"])(async ()=>{
+    const refresh = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"])(async (force = false)=>{
         if (inFlightRef.current) {
             dirtyRef.current = true; // run once more when the current request finishes
+            pendingForceRef.current ||= force;
+            return;
+        }
+        if (!force && Date.now() - lastRefreshAtRef.current < MIN_STATE_REFRESH_INTERVAL_MS) {
             return;
         }
         inFlightRef.current = true;
         try {
             do {
                 dirtyRef.current = false;
+                force ||= pendingForceRef.current;
+                pendingForceRef.current = false;
+                if (!force && Date.now() - lastRefreshAtRef.current < MIN_STATE_REFRESH_INTERVAL_MS) {
+                    break;
+                }
+                force = false;
+                lastRefreshAtRef.current = Date.now();
                 const pid = playerIdRef.current;
                 const seq = ++seqRef.current;
                 try {
@@ -3247,14 +3261,15 @@ function useF3State(role, playerId) {
     // Use this for state returned by POST responses (join, answer, buzzer).
     // It marks everything requested so far as stale, so an older poll can't overwrite it.
     const setState = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useCallback"])((next)=>{
+        lastRefreshAtRef.current = Date.now();
         appliedRef.current = seqRef.current;
         setStateRaw(next);
     }, []);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
-        refresh();
+        refresh(true);
         const timer = setInterval(()=>{
             refresh();
-        }, 1000);
+        }, MIN_STATE_REFRESH_INTERVAL_MS);
         let es = null;
         if (typeof EventSource !== 'undefined') {
             es = new EventSource('/api/events');
@@ -3269,7 +3284,7 @@ function useF3State(role, playerId) {
     }, [
         refresh,
         playerId
-    ]); // playerId here = refetch immediately when it changes
+    ]); // playerId changes bypass the regular polling interval
     return {
         state,
         setState,

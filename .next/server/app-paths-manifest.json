@@ -14,6 +14,7 @@
   "/api/host/remove-player/route": "app/api/host/remove-player/route.js",
   "/api/join/route": "app/api/join/route.js",
   "/api/network-info/route": "app/api/network-info/route.js",
+  "/api/player/deck/route": "app/api/player/deck/route.js",
   "/api/qr/route": "app/api/qr/route.js",
   "/api/state/route": "app/api/state/route.js",
   "/host/page": "app/host/page.js",

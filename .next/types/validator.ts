@@ -250,6 +250,16 @@ type RouteHandlerConfig<Route extends AppRouteHandlerRoutes = AppRouteHandlerRou
   type __Unused = __Check
 }
 
+// Validate ../../src/app/api/player/deck/route.ts
+{
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/player/deck">> = Specific
+  const handler = {} as typeof import("../../src/app/api/player/deck/route.js")
+  type __Check = __IsExpected<typeof handler>
+  
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../src/app/api/qr/route.ts
 {
   type __IsExpected<Specific extends RouteHandlerConfig<"/api/qr">> = Specific

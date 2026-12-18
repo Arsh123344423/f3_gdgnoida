@@ -192,6 +192,7 @@ export interface PublicState {
   phase: RacePhase;
   clockSeconds: number;
   lightsLit: number;
+  lightsStartedAt: number | null;
   buzzerEnabled: boolean;
   lapsConfig: Required<LapConfig>[];
   totalLaps: number;

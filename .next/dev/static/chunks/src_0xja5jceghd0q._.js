@@ -3224,6 +3224,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var _s = __turbopack_context__.k.signature();
 'use client';
 ;
+const MIN_STATE_REFRESH_INTERVAL_MS = 3000;
 async function postJson(url, body = {}) {
     const res = await fetch(url, {
         method: 'POST',
@@ -3246,18 +3247,31 @@ function useF3State(role, playerId) {
     playerIdRef.current = playerId ?? null;
     const inFlightRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(false);
     const dirtyRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(false); // a refresh was requested while one was running
+    const pendingForceRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(false);
+    const lastRefreshAtRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(0);
     const seqRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(0); // sequence number of the latest request started
     const appliedRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(0); // sequence number of the newest state we have applied
     const refresh = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
-        "useF3State.useCallback[refresh]": async ()=>{
+        "useF3State.useCallback[refresh]": async (force = false)=>{
             if (inFlightRef.current) {
                 dirtyRef.current = true; // run once more when the current request finishes
+                pendingForceRef.current ||= force;
+                return;
+            }
+            if (!force && Date.now() - lastRefreshAtRef.current < MIN_STATE_REFRESH_INTERVAL_MS) {
                 return;
             }
             inFlightRef.current = true;
             try {
                 do {
                     dirtyRef.current = false;
+                    force ||= pendingForceRef.current;
+                    pendingForceRef.current = false;
+                    if (!force && Date.now() - lastRefreshAtRef.current < MIN_STATE_REFRESH_INTERVAL_MS) {
+                        break;
+                    }
+                    force = false;
+                    lastRefreshAtRef.current = Date.now();
                     const pid = playerIdRef.current;
                     const seq = ++seqRef.current;
                     try {
@@ -3294,18 +3308,19 @@ function useF3State(role, playerId) {
     // It marks everything requested so far as stale, so an older poll can't overwrite it.
     const setState = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
         "useF3State.useCallback[setState]": (next)=>{
+            lastRefreshAtRef.current = Date.now();
             appliedRef.current = seqRef.current;
             setStateRaw(next);
         }
     }["useF3State.useCallback[setState]"], []);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "useF3State.useEffect": ()=>{
-            refresh();
+            refresh(true);
             const timer = setInterval({
                 "useF3State.useEffect.timer": ()=>{
                     refresh();
                 }
-            }["useF3State.useEffect.timer"], 1000);
+            }["useF3State.useEffect.timer"], MIN_STATE_REFRESH_INTERVAL_MS);
             let es = null;
             if (typeof EventSource !== 'undefined') {
                 es = new EventSource('/api/events');
@@ -3325,14 +3340,14 @@ function useF3State(role, playerId) {
     }["useF3State.useEffect"], [
         refresh,
         playerId
-    ]); // playerId here = refetch immediately when it changes
+    ]); // playerId changes bypass the regular polling interval
     return {
         state,
         setState,
         refresh
     };
 }
-_s(useF3State, "xnHjdTLrd2v+RtCKhudl23aVRGU=");
+_s(useF3State, "Ym4Hu1g9EMSEW1Lj669vJXhahQY=");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }

@@ -120,6 +120,12 @@
       "namedRegex": "^/api/network\\-info(?:/)?$"
     },
     {
+      "page": "/api/player/deck",
+      "regex": "^/api/player/deck(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/player/deck(?:/)?$"
+    },
+    {
       "page": "/api/qr",
       "regex": "^/api/qr(?:/)?$",
       "routeKeys": {},
