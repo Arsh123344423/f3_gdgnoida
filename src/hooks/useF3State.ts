@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { PublicState } from '@/lib/types';
 
+const MIN_STATE_REFRESH_INTERVAL_MS = 3000;
+
 export async function postJson<T = PublicState>(url: string, body: unknown = {}): Promise<T> {
   const res = await fetch(url, {
     method: 'POST',
@@ -25,18 +27,39 @@ export function useF3State(role: 'host' | 'screen' | 'player' | 'public', player
 
   const inFlightRef = useRef(false);
   const dirtyRef = useRef(false); // a refresh was requested while one was running
+  const pendingForceRef = useRef(false);
+  const lastRefreshAtRef = useRef(0);
   const seqRef = useRef(0); // sequence number of the latest request started
   const appliedRef = useRef(0); // sequence number of the newest state we have applied
 
-  const refresh = useCallback(async () => {
+  const refresh = useCallback(async (force = false) => {
     if (inFlightRef.current) {
       dirtyRef.current = true; // run once more when the current request finishes
+      pendingForceRef.current ||= force;
       return;
     }
+    if (
+      !force &&
+      Date.now() - lastRefreshAtRef.current < MIN_STATE_REFRESH_INTERVAL_MS
+    ) {
+      return;
+    }
+
     inFlightRef.current = true;
     try {
       do {
         dirtyRef.current = false;
+        force ||= pendingForceRef.current;
+        pendingForceRef.current = false;
+        if (
+          !force &&
+          Date.now() - lastRefreshAtRef.current < MIN_STATE_REFRESH_INTERVAL_MS
+        ) {
+          break;
+        }
+        force = false;
+        lastRefreshAtRef.current = Date.now();
+
         const pid = playerIdRef.current;
         const seq = ++seqRef.current;
         try {
@@ -66,15 +89,16 @@ export function useF3State(role: 'host' | 'screen' | 'player' | 'public', player
   // Use this for state returned by POST responses (join, answer, buzzer).
   // It marks everything requested so far as stale, so an older poll can't overwrite it.
   const setState = useCallback((next: PublicState) => {
+    lastRefreshAtRef.current = Date.now();
     appliedRef.current = seqRef.current;
     setStateRaw(next);
   }, []);
 
   useEffect(() => {
-    refresh();
+    refresh(true);
     const timer = setInterval(() => {
       refresh();
-    }, 1000);
+    }, MIN_STATE_REFRESH_INTERVAL_MS);
 
     let es: EventSource | null = null;
     if (typeof EventSource !== 'undefined') {
@@ -88,7 +112,7 @@ export function useF3State(role: 'host' | 'screen' | 'player' | 'public', player
       clearInterval(timer);
       if (es) es.close();
     };
-  }, [refresh, playerId]); // playerId here = refetch immediately when it changes
+  }, [refresh, playerId]); // playerId changes bypass the regular polling interval
 
   return { state, setState, refresh };
 }

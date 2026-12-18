@@ -1,11 +1,17 @@
 import { NextRequest } from 'next/server';
 import { buildPublicState } from '@/lib/gameStore';
-import { jsonNoStore } from '@/lib/routeHelper';
+import { handleRouteError, jsonNoStore } from '@/lib/routeHelper';
+import { readSharedGameState } from '@/lib/sharedGameState';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
-  const playerId = req.nextUrl.searchParams.get('playerId');
-  const role = req.nextUrl.searchParams.get('role') || 'public';
-  return jsonNoStore(buildPublicState(playerId, role));
+  try {
+    const playerId = req.nextUrl.searchParams.get('playerId');
+    const role = req.nextUrl.searchParams.get('role') || 'public';
+    const state = await readSharedGameState(() => buildPublicState(playerId, role));
+    return jsonNoStore(state);
+  } catch (err) {
+    return handleRouteError(err);
+  }
 }

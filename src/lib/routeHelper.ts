@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { GameActionError } from './gameStore';
+import { SharedGameStateError } from './sharedGameState';
 
 export function jsonNoStore(data: unknown, status = 200) {
   return NextResponse.json(data, {
@@ -9,6 +10,9 @@ export function jsonNoStore(data: unknown, status = 200) {
 }
 
 export function handleRouteError(err: unknown) {
+  if (err instanceof SharedGameStateError) {
+    return jsonNoStore({ error: err.message }, err.status);
+  }
   if (err instanceof GameActionError) {
     return jsonNoStore({ error: err.message, ...(err.extra || {}) }, err.status);
   }

@@ -183,7 +183,7 @@ interface PlayerRecord {
   arrowUntil: number;
 }
 
-interface InternalGameState {
+export interface InternalGameState {
   phase: RacePhase;
   lapsConfig: Required<LapConfig>[];
   deck: HydratedDeckQuestion[];
@@ -308,6 +308,64 @@ function getStore(): GlobalStoreContainer {
 function clearTimers(store: GlobalStoreContainer) {
   for (const t of store.timers) clearTimeout(t);
   store.timers = [];
+}
+
+export function getGameStateSnapshot() {
+  return getStore().state;
+}
+
+export function setGameStateSnapshot(state: InternalGameState) {
+  const store = getStore();
+  clearTimers(store);
+  store.state = state;
+}
+
+export function createInitialGameState() {
+  return createInitialState();
+}
+
+export function advanceTimedTransitions() {
+  const store = getStore();
+  const { state } = store;
+  const now = Date.now();
+
+  if (state.phase === 'lights' && state.lightsStartedAt !== null) {
+    const elapsed = Math.max(0, now - state.lightsStartedAt);
+    if (elapsed >= 5 * LIGHT_STEP_MS + 750) {
+      const startAt = state.lightsStartedAt + 5 * LIGHT_STEP_MS + 750;
+      state.lightsLit = 0;
+      state.phase = 'racing';
+      state.raceStartTime = startAt;
+      state.pausedAt = null;
+      state.totalPausedMs = 0;
+      for (const player of activePlayersList(state)) {
+        player.questionStartedAt = startAt;
+        player.lapStartedAt = startAt;
+      }
+      pushEvent(state, 'LIGHTS OUT! Race underway', 'success');
+      notifyListeners(store);
+    } else {
+      const lightsLit = Math.min(5, Math.floor(elapsed / LIGHT_STEP_MS));
+      if (lightsLit !== state.lightsLit) {
+        state.lightsLit = lightsLit;
+        notifyListeners(store);
+      }
+    }
+  }
+
+  if (
+    state.phase === 'buzzer' &&
+    state.buzzer.step === 'count' &&
+    now - state.buzzer.stepStartedAt >= BZ_LEAD_MS
+  ) {
+    const openedAt = state.buzzer.stepStartedAt + BZ_LEAD_MS;
+    state.buzzer.step = 'open';
+    state.buzzer.stepStartedAt = openedAt;
+    state.buzzer.open = true;
+    state.buzzer.openedAt = openedAt;
+    pushEvent(state, 'BUZZERS OPEN!', 'success');
+    notifyListeners(store);
+  }
 }
 
 function notifyListeners(store: GlobalStoreContainer) {
@@ -521,6 +579,7 @@ function getPlayerBuzzerStatus(
 }
 
 export function buildPublicState(playerId: string | null = null, role = 'public'): PublicState {
+  advanceTimedTransitions();
   const { state } = getStore();
   const now = Date.now();
   const standings = computeStandings(state);
@@ -958,32 +1017,6 @@ function transitionToLights(store: GlobalStoreContainer) {
   state.lightsStartedAt = Date.now();
   pushEvent(state, '5 red lights sequence initiated', 'warning');
   notifyListeners(store);
-
-  for (let i = 1; i <= 5; i++) {
-    const t = setTimeout(() => {
-      if (store.state.phase !== 'lights') return;
-      store.state.lightsLit = i;
-      notifyListeners(store);
-    }, i * LIGHT_STEP_MS);
-    store.timers.push(t);
-  }
-
-  const goTimer = setTimeout(() => {
-    if (store.state.phase !== 'lights') return;
-    const now = Date.now();
-    store.state.lightsLit = 0;
-    store.state.phase = 'racing';
-    store.state.raceStartTime = now;
-    store.state.pausedAt = null;
-    store.state.totalPausedMs = 0;
-    for (const p of activePlayersList(store.state)) {
-      p.questionStartedAt = now;
-      p.lapStartedAt = now;
-    }
-    pushEvent(store.state, 'LIGHTS OUT! Race underway', 'success');
-    notifyListeners(store);
-  }, 5 * LIGHT_STEP_MS + 750);
-  store.timers.push(goTimer);
 }
 
 function assignRacePointsAndEligibleTop5(state: InternalGameState) {
@@ -1338,17 +1371,6 @@ export function judgeBuzzer(
     b.step = 'count';
     b.stepStartedAt = Date.now();
     pushEvent(state, `Buzzer question ${b.promptIndex + 1}: 3, 2, 1...`, 'warning');
-
-    const t = setTimeout(() => {
-      if (store.state.phase !== 'buzzer' || store.state.buzzer.step !== 'count') return;
-      store.state.buzzer.step = 'open';
-      store.state.buzzer.stepStartedAt = Date.now();
-      store.state.buzzer.open = true;
-      store.state.buzzer.openedAt = Date.now();
-      pushEvent(store.state, 'BUZZERS OPEN!', 'success');
-      notifyListeners(store);
-    }, BZ_LEAD_MS);
-    store.timers.push(t);
   } else if ((action === 'judge' || action === 'award' || action === 'reopen') && b.step === 'locked') {
     const isCorrect =
       action === 'award' ? true : action === 'reopen' ? false : Boolean(options?.ok);
