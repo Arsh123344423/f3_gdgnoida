@@ -1,0 +1,171 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/answer",
+      "regex": "^/api/answer(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/answer(?:/)?$"
+    },
+    {
+      "page": "/api/auth/login",
+      "regex": "^/api/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/session",
+      "regex": "^/api/auth/session(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/session(?:/)?$"
+    },
+    {
+      "page": "/api/buzzer/press",
+      "regex": "^/api/buzzer/press(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/buzzer/press(?:/)?$"
+    },
+    {
+      "page": "/api/events",
+      "regex": "^/api/events(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/events(?:/)?$"
+    },
+    {
+      "page": "/api/host/advance",
+      "regex": "^/api/host/advance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/host/advance(?:/)?$"
+    },
+    {
+      "page": "/api/host/buzzer-judge",
+      "regex": "^/api/host/buzzer\\-judge(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/host/buzzer\\-judge(?:/)?$"
+    },
+    {
+      "page": "/api/host/config",
+      "regex": "^/api/host/config(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/host/config(?:/)?$"
+    },
+    {
+      "page": "/api/host/message",
+      "regex": "^/api/host/message(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/host/message(?:/)?$"
+    },
+    {
+      "page": "/api/host/moderate-player",
+      "regex": "^/api/host/moderate\\-player(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/host/moderate\\-player(?:/)?$"
+    },
+    {
+      "page": "/api/host/remove-player",
+      "regex": "^/api/host/remove\\-player(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/host/remove\\-player(?:/)?$"
+    },
+    {
+      "page": "/api/join",
+      "regex": "^/api/join(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/join(?:/)?$"
+    },
+    {
+      "page": "/api/network-info",
+      "regex": "^/api/network\\-info(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/network\\-info(?:/)?$"
+    },
+    {
+      "page": "/api/qr",
+      "regex": "^/api/qr(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/qr(?:/)?$"
+    },
+    {
+      "page": "/api/state",
+      "regex": "^/api/state(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/state(?:/)?$"
+    },
+    {
+      "page": "/host",
+      "regex": "^/host(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/host(?:/)?$"
+    },
+    {
+      "page": "/play",
+      "regex": "^/play(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/play(?:/)?$"
+    },
+    {
+      "page": "/screen",
+      "regex": "^/screen(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/screen(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

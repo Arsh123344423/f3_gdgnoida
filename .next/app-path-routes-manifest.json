@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/answer/route": "/api/answer",
+  "/api/auth/login/route": "/api/auth/login",
+  "/api/auth/session/route": "/api/auth/session",
+  "/api/buzzer/press/route": "/api/buzzer/press",
+  "/api/events/route": "/api/events",
+  "/api/host/advance/route": "/api/host/advance",
+  "/api/host/buzzer-judge/route": "/api/host/buzzer-judge",
+  "/api/host/config/route": "/api/host/config",
+  "/api/host/message/route": "/api/host/message",
+  "/api/host/moderate-player/route": "/api/host/moderate-player",
+  "/api/host/remove-player/route": "/api/host/remove-player",
+  "/api/join/route": "/api/join",
+  "/api/network-info/route": "/api/network-info",
+  "/api/qr/route": "/api/qr",
+  "/api/state/route": "/api/state",
+  "/host/page": "/host",
+  "/page": "/",
+  "/play/page": "/play",
+  "/screen/page": "/screen"
+}

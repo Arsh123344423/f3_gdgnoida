@@ -1,0 +1,68 @@
+/* [project]/src/app/page.module.css [app-client] (css) */
+.page-module___8aEwW__main {
+  background: #000;
+  place-items: center;
+  display: grid;
+  position: fixed;
+  inset: 0;
+}
+
+.page-module___8aEwW__wrapper {
+  position: relative;
+}
+
+.page-module___8aEwW__glow {
+  opacity: .6;
+  filter: blur(16px);
+  background: linear-gradient(to right, #dc2626, #f97316);
+  border-radius: 16px;
+  transition: opacity .3s;
+  position: absolute;
+  inset: -4px;
+}
+
+.page-module___8aEwW__wrapper:hover .page-module___8aEwW__glow {
+  opacity: 1;
+}
+
+.page-module___8aEwW__button {
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  background: #dc2626;
+  border-radius: 12px;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s, background-color .2s;
+  display: flex;
+  position: relative;
+  box-shadow: 0 10px 25px #00000080;
+}
+
+.page-module___8aEwW__button:hover {
+  background: #ef4444;
+  transform: scale(1.05);
+}
+
+.page-module___8aEwW__button:active {
+  transform: scale(.95);
+}
+
+.page-module___8aEwW__button:focus-visible {
+  outline-offset: 3px;
+  outline: 2px solid #fff;
+}
+
+.page-module___8aEwW__arrow {
+  transition: transform .2s;
+}
+
+.page-module___8aEwW__wrapper:hover .page-module___8aEwW__arrow {
+  transform: translateX(4px);
+}
+
+/*# sourceMappingURL=src_app_page_module_0cxh65oc8wrnv.css.map*/

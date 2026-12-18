@@ -317,29 +317,6 @@ function PlayClient() {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
                 className: "phone-shell",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
-                        style: {
-                            fontSize: 10,
-                            opacity: 0.7,
-                            whiteSpace: 'pre-wrap',
-                            margin: 0
-                        },
-                        children: JSON.stringify({
-                            phase,
-                            hasState: !!state,
-                            hasMe: !!me,
-                            q: activeQuestion?.instanceId ?? null,
-                            qType: activeQuestion?.type ?? null,
-                            idx: me?.currentIndex,
-                            total: me?.totalQuestions,
-                            inPit: me?.inPit,
-                            err: answerError
-                        })
-                    }, void 0, false, {
-                        fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 244,
-                        columnNumber: 9
-                    }, this),
                     state?.broadcastMessage?.text ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "broadcast-banner",
                         children: [
@@ -348,20 +325,20 @@ function PlayClient() {
                                 children: "Race control"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 259,
+                                lineNumber: 247,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: state.broadcastMessage.text
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 260,
+                                lineNumber: 248,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 258,
+                        lineNumber: 246,
                         columnNumber: 11
                     }, this) : null,
                     me?.removed ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -382,7 +359,7 @@ function PlayClient() {
                                 children: "REMOVED FROM RACE"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 266,
+                                lineNumber: 254,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -390,13 +367,13 @@ function PlayClient() {
                                 children: "You were removed from this race. Ask the host if this is a mistake."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 269,
+                                lineNumber: 257,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 265,
+                        lineNumber: 253,
                         columnNumber: 11
                     }, this) : !me ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         style: {
@@ -411,7 +388,7 @@ function PlayClient() {
                                 children: phase === 'ready' ? '> The grid opens soon' : canJoin ? '> Grid is open — enter your name' : '> The race has started'
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 275,
+                                lineNumber: 263,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -420,13 +397,13 @@ function PlayClient() {
                                     "FASTEST",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 284,
+                                        lineNumber: 272,
                                         columnNumber: 15
                                     }, this),
                                     "FINGER",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 286,
+                                        lineNumber: 274,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -434,13 +411,13 @@ function PlayClient() {
                                         children: "FIRST."
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 287,
+                                        lineNumber: 275,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 282,
+                                lineNumber: 270,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -456,7 +433,7 @@ function PlayClient() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 289,
+                                lineNumber: 277,
                                 columnNumber: 13
                             }, this),
                             phase === 'ready' || phase === 'grid_open' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -469,7 +446,7 @@ function PlayClient() {
                                         children: "Your name on the big screen"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 296,
+                                        lineNumber: 284,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -483,7 +460,7 @@ function PlayClient() {
                                         autoComplete: "name"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 299,
+                                        lineNumber: 287,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -493,7 +470,7 @@ function PlayClient() {
                                         children: phase === 'ready' ? 'GRID OPENS SOON' : 'TAKE THE GRID'
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 309,
+                                        lineNumber: 297,
                                         columnNumber: 17
                                     }, this),
                                     joinError ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -501,13 +478,13 @@ function PlayClient() {
                                         children: joinError
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 312,
+                                        lineNumber: 300,
                                         columnNumber: 30
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 295,
+                                lineNumber: 283,
                                 columnNumber: 15
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "card question-card",
@@ -523,12 +500,12 @@ function PlayClient() {
                                     children: "THE RACE HAS STARTED"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 316,
+                                    lineNumber: 304,
                                     columnNumber: 17
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 315,
+                                lineNumber: 303,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -542,7 +519,7 @@ function PlayClient() {
                                                 children: totalLaps
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 328,
+                                                lineNumber: 316,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -552,13 +529,13 @@ function PlayClient() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 329,
+                                                lineNumber: 317,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 327,
+                                        lineNumber: 315,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -569,20 +546,20 @@ function PlayClient() {
                                                 children: "3s"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 332,
+                                                lineNumber: 320,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: "pit stop after a wrong answer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 333,
+                                                lineNumber: 321,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 331,
+                                        lineNumber: 319,
                                         columnNumber: 15
                                     }, this),
                                     state?.buzzerEnabled ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -593,32 +570,32 @@ function PlayClient() {
                                                 children: "5"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 337,
+                                                lineNumber: 325,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: "fastest go to the buzzer final"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 338,
+                                                lineNumber: 326,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 336,
+                                        lineNumber: 324,
                                         columnNumber: 17
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 326,
+                                lineNumber: 314,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 274,
+                        lineNumber: 262,
                         columnNumber: 11
                     }, this) : phase === 'grid_open' || phase === 'ready' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         className: "card question-card",
@@ -632,7 +609,7 @@ function PlayClient() {
                                 children: "> You're on the grid"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 345,
+                                lineNumber: 333,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -645,7 +622,7 @@ function PlayClient() {
                                 children: me.code
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 346,
+                                lineNumber: 334,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -656,7 +633,7 @@ function PlayClient() {
                                 children: me.name
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 349,
+                                lineNumber: 337,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -674,7 +651,7 @@ function PlayClient() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 350,
+                                lineNumber: 338,
                                 columnNumber: 13
                             }, this),
                             me.held ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -689,7 +666,7 @@ function PlayClient() {
                                 children: "The host is checking your name. The big screen shows ••• for now."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 354,
+                                lineNumber: 342,
                                 columnNumber: 15
                             }, this) : null,
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -697,13 +674,13 @@ function PlayClient() {
                                 children: "Eyes on the big screen. Five red lights, then go."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 367,
+                                lineNumber: 355,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 344,
+                        lineNumber: 332,
                         columnNumber: 11
                     }, this) : phase === 'lights' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         style: {
@@ -719,7 +696,7 @@ function PlayClient() {
                                 children: "> Fingers ready — wait for lights out"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 381,
+                                lineNumber: 369,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$LightsGantry$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["LightsGantry"], {
@@ -727,7 +704,7 @@ function PlayClient() {
                                 size: "compact"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 382,
+                                lineNumber: 370,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -738,7 +715,7 @@ function PlayClient() {
                                 children: state?.lightsLit === 5 ? 'HOLD...' : 'ENGINES ON'
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 383,
+                                lineNumber: 371,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -746,16 +723,59 @@ function PlayClient() {
                                 children: "First question on GO"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 386,
+                                lineNumber: 374,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 372,
+                        lineNumber: 360,
                         columnNumber: 11
                     }, this) : phase === 'paused' && !me.finished && !me.dnf ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         className: "full-flag-card safety-car",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "mono",
+                                style: {
+                                    fontSize: 12,
+                                    opacity: 0.7
+                                },
+                                children: "RACE CONTROL"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/play/page.tsx",
+                                lineNumber: 378,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                className: "display-italic",
+                                style: {
+                                    fontSize: 44,
+                                    margin: 0
+                                },
+                                children: "SAFETY CAR"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/play/page.tsx",
+                                lineNumber: 381,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                style: {
+                                    margin: 0,
+                                    fontSize: 16
+                                },
+                                children: "Every clock is paused. Nobody loses time."
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/play/page.tsx",
+                                lineNumber: 384,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/play/page.tsx",
+                        lineNumber: 377,
+                        columnNumber: 11
+                    }, this) : phase === 'stopped' && !me.finished && !me.dnf ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+                        className: "full-flag-card red-flag",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "mono",
@@ -775,7 +795,7 @@ function PlayClient() {
                                     fontSize: 44,
                                     margin: 0
                                 },
-                                children: "SAFETY CAR"
+                                children: "RED FLAG"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
                                 lineNumber: 393,
@@ -786,7 +806,7 @@ function PlayClient() {
                                     margin: 0,
                                     fontSize: 16
                                 },
-                                children: "Every clock is paused. Nobody loses time."
+                                children: "The race is stopped. Stand by."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
                                 lineNumber: 396,
@@ -796,49 +816,6 @@ function PlayClient() {
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
                         lineNumber: 389,
-                        columnNumber: 11
-                    }, this) : phase === 'stopped' && !me.finished && !me.dnf ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                        className: "full-flag-card red-flag",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "mono",
-                                style: {
-                                    fontSize: 12,
-                                    opacity: 0.7
-                                },
-                                children: "RACE CONTROL"
-                            }, void 0, false, {
-                                fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 402,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                className: "display-italic",
-                                style: {
-                                    fontSize: 44,
-                                    margin: 0
-                                },
-                                children: "RED FLAG"
-                            }, void 0, false, {
-                                fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 405,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                style: {
-                                    margin: 0,
-                                    fontSize: 16
-                                },
-                                children: "The race is stopped. Stand by."
-                            }, void 0, false, {
-                                fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 408,
-                                columnNumber: 13
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 401,
                         columnNumber: 11
                     }, this) : (phase === 'racing' || phase === 'paused' || phase === 'stopped') && !me.finished && !me.dnf ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         style: {
@@ -872,7 +849,7 @@ function PlayClient() {
                                                 children: activeQuestion ? `Lap ${activeQuestion.lap} · ${activeQuestion.lapName}` : 'Racing'
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 418,
+                                                lineNumber: 406,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -889,13 +866,13 @@ function PlayClient() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 423,
+                                                lineNumber: 411,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 417,
+                                        lineNumber: 405,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -904,12 +881,12 @@ function PlayClient() {
                                                 className: `${i < me.currentIndex ? 'done' : i === me.currentIndex ? 'now' : ''} ${seg.gap ? 'gap' : ''}`
                                             }, i, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 429,
+                                                lineNumber: 417,
                                                 columnNumber: 19
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 427,
+                                        lineNumber: 415,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -941,13 +918,13 @@ function PlayClient() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 440,
+                                                        lineNumber: 428,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 438,
+                                                lineNumber: 426,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -962,19 +939,19 @@ function PlayClient() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 444,
+                                                lineNumber: 432,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 437,
+                                        lineNumber: 425,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 416,
+                                lineNumber: 404,
                                 columnNumber: 13
                             }, this),
                             inPitNow ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1000,7 +977,7 @@ function PlayClient() {
                                                         strokeWidth: "10"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 454,
+                                                        lineNumber: 442,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
@@ -1015,13 +992,13 @@ function PlayClient() {
                                                         strokeDashoffset: ringCirc * (1 - pitFrac)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 462,
+                                                        lineNumber: 450,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 453,
+                                                lineNumber: 441,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1029,13 +1006,13 @@ function PlayClient() {
                                                 children: (pitRemainingMs / 1000).toFixed(1)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 474,
+                                                lineNumber: 462,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 452,
+                                        lineNumber: 440,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1048,7 +1025,7 @@ function PlayClient() {
                                         children: "PIT STOP"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 476,
+                                        lineNumber: 464,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1062,13 +1039,13 @@ function PlayClient() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 479,
+                                        lineNumber: 467,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 451,
+                                lineNumber: 439,
                                 columnNumber: 15
                             }, this) : activeQuestion ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "card question-card",
@@ -1083,7 +1060,7 @@ function PlayClient() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 488,
+                                        lineNumber: 476,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1091,7 +1068,7 @@ function PlayClient() {
                                         children: activeQuestion.prompt
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 491,
+                                        lineNumber: 479,
                                         columnNumber: 17
                                     }, this),
                                     activeQuestion.type === 'picture' && activeQuestion.svg ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1101,7 +1078,7 @@ function PlayClient() {
                                         }
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 494,
+                                        lineNumber: 482,
                                         columnNumber: 19
                                     }, this) : null,
                                     activeQuestion.type === 'tf' && activeQuestion.options ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1116,13 +1093,13 @@ function PlayClient() {
                                                 children: opt
                                             }, opt, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 505,
+                                                lineNumber: 493,
                                                 columnNumber: 25
                                             }, this);
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 501,
+                                        lineNumber: 489,
                                         columnNumber: 19
                                     }, this) : activeQuestion.type === 'order' && activeQuestion.shuffledItems ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                                         children: [
@@ -1131,7 +1108,7 @@ function PlayClient() {
                                                 children: "Tap the steps in the right order"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 519,
+                                                lineNumber: 507,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1151,7 +1128,7 @@ function PlayClient() {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                                    lineNumber: 529,
+                                                                    lineNumber: 517,
                                                                     columnNumber: 31
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1161,13 +1138,13 @@ function PlayClient() {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                                    lineNumber: 530,
+                                                                    lineNumber: 518,
                                                                     columnNumber: 31
                                                                 }, this)
                                                             ]
                                                         }, slotIdx, true, {
                                                             fileName: "[project]/src/app/play/page.tsx",
-                                                            lineNumber: 528,
+                                                            lineNumber: 516,
                                                             columnNumber: 29
                                                         }, this);
                                                     }
@@ -1192,7 +1169,7 @@ function PlayClient() {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                                    lineNumber: 547,
+                                                                    lineNumber: 535,
                                                                     columnNumber: 31
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1203,7 +1180,7 @@ function PlayClient() {
                                                                     children: item?.label
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                                    lineNumber: 548,
+                                                                    lineNumber: 536,
                                                                     columnNumber: 31
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1215,13 +1192,13 @@ function PlayClient() {
                                                                     children: "Undo"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                                    lineNumber: 549,
+                                                                    lineNumber: 537,
                                                                     columnNumber: 31
                                                                 }, this)
                                                             ]
                                                         }, slotIdx, true, {
                                                             fileName: "[project]/src/app/play/page.tsx",
-                                                            lineNumber: 537,
+                                                            lineNumber: 525,
                                                             columnNumber: 29
                                                         }, this);
                                                     }
@@ -1236,26 +1213,26 @@ function PlayClient() {
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                                lineNumber: 557,
+                                                                lineNumber: 545,
                                                                 columnNumber: 29
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "Tap step below"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                                lineNumber: 558,
+                                                                lineNumber: 546,
                                                                 columnNumber: 29
                                                             }, this)
                                                         ]
                                                     }, slotIdx, true, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 556,
+                                                        lineNumber: 544,
                                                         columnNumber: 27
                                                     }, this);
                                                 })
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 520,
+                                                lineNumber: 508,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1279,25 +1256,25 @@ function PlayClient() {
                                                                 children: "+"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                                lineNumber: 581,
+                                                                lineNumber: 569,
                                                                 columnNumber: 29
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: item.label
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                                lineNumber: 582,
+                                                                lineNumber: 570,
                                                                 columnNumber: 29
                                                             }, this)
                                                         ]
                                                     }, item.displayIndex, true, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 568,
+                                                        lineNumber: 556,
                                                         columnNumber: 27
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 564,
+                                                lineNumber: 552,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1311,13 +1288,13 @@ function PlayClient() {
                                                 children: "LOCK IN ORDER"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 587,
+                                                lineNumber: 575,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 518,
+                                        lineNumber: 506,
                                         columnNumber: 19
                                     }, this) : activeQuestion.options ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "options-stack",
@@ -1340,26 +1317,26 @@ function PlayClient() {
                                                         children: keys[idx] || idx + 1
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 610,
+                                                        lineNumber: 598,
                                                         columnNumber: 27
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: opt
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 611,
+                                                        lineNumber: 599,
                                                         columnNumber: 27
                                                     }, this)
                                                 ]
                                             }, idx, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 603,
+                                                lineNumber: 591,
                                                 columnNumber: 25
                                             }, this);
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 598,
+                                        lineNumber: 586,
                                         columnNumber: 19
                                     }, this) : null,
                                     answerError ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1367,13 +1344,13 @@ function PlayClient() {
                                         children: answerError
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 618,
+                                        lineNumber: 606,
                                         columnNumber: 32
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 487,
+                                lineNumber: 475,
                                 columnNumber: 15
                             }, this) : null,
                             lapOverlay ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1393,7 +1370,7 @@ function PlayClient() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 624,
+                                        lineNumber: 612,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1404,19 +1381,19 @@ function PlayClient() {
                                         children: activeQuestion ? `Next: ${activeQuestion.lapName} (${(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["lapKindLabel"])(activeQuestion.lapKind).toLowerCase()})` : 'Keep pushing!'
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 627,
+                                        lineNumber: 615,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 623,
+                                lineNumber: 611,
                                 columnNumber: 15
                             }, this) : null
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 415,
+                        lineNumber: 403,
                         columnNumber: 11
                     }, this) : phase === 'buzzer' && state && bz ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         className: "card question-card",
@@ -1434,7 +1411,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 639,
+                                    lineNumber: 627,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1446,7 +1423,7 @@ function PlayClient() {
                                     children: "LOOK AT THE BIG SCREEN"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 645,
+                                    lineNumber: 633,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1462,7 +1439,7 @@ function PlayClient() {
                                                     children: idx + 1
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                    lineNumber: 655,
+                                                    lineNumber: 643,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1470,7 +1447,7 @@ function PlayClient() {
                                                     children: f.held ? '•••' : f.code
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                    lineNumber: 658,
+                                                    lineNumber: 646,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1481,7 +1458,7 @@ function PlayClient() {
                                                     children: f.held ? 'Hidden' : f.name
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 647,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -1489,18 +1466,18 @@ function PlayClient() {
                                                     children: f.buzzerScore
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/play/page.tsx",
-                                                    lineNumber: 662,
+                                                    lineNumber: 650,
                                                     columnNumber: 25
                                                 }, this)
                                             ]
                                         }, f.id, true, {
                                             fileName: "[project]/src/app/play/page.tsx",
-                                            lineNumber: 654,
+                                            lineNumber: 642,
                                             columnNumber: 23
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 648,
+                                    lineNumber: 636,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1512,13 +1489,13 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 666,
+                                    lineNumber: 654,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 638,
+                            lineNumber: 626,
                             columnNumber: 15
                         }, this) : bzStep === 'intro' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1527,7 +1504,7 @@ function PlayClient() {
                                     children: "BUZZER FINAL"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 672,
+                                    lineNumber: 660,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1539,7 +1516,7 @@ function PlayClient() {
                                     children: "YOU'RE IN THE FINAL!"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 673,
+                                    lineNumber: 661,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1551,7 +1528,7 @@ function PlayClient() {
                                     children: me.code
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 676,
+                                    lineNumber: 664,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1570,7 +1547,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 679,
+                                    lineNumber: 667,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1578,13 +1555,13 @@ function PlayClient() {
                                     children: "The question shows on the big screen. First to buzz answers out loud."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 682,
+                                    lineNumber: 670,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 671,
+                            lineNumber: 659,
                             columnNumber: 15
                         }, this) : bzStep === 'ready' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1598,7 +1575,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 688,
+                                    lineNumber: 676,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1608,7 +1585,7 @@ function PlayClient() {
                                     children: "BUZZ"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 691,
+                                    lineNumber: 679,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1619,7 +1596,7 @@ function PlayClient() {
                                     children: "GET READY"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 694,
+                                    lineNumber: 682,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1627,13 +1604,13 @@ function PlayClient() {
                                     children: "Eyes on the big screen"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 697,
+                                    lineNumber: 685,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 687,
+                            lineNumber: 675,
                             columnNumber: 15
                         }, this) : bzStep === 'count' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1647,7 +1624,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 701,
+                                    lineNumber: 689,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1659,7 +1636,7 @@ function PlayClient() {
                                     children: "Buzzer opens in"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 704,
+                                    lineNumber: 692,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1671,13 +1648,13 @@ function PlayClient() {
                                     children: Math.max(1, Math.ceil(Math.max(0, bz.countdownRemainingMs - Math.max(0, nowMs - (state.serverTime || nowMs))) / 1000))
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 707,
+                                    lineNumber: 695,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 700,
+                            lineNumber: 688,
                             columnNumber: 15
                         }, this) : me.buzzerStatus === 'out' && [
                             'open',
@@ -1694,7 +1671,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 721,
+                                    lineNumber: 709,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1706,7 +1683,7 @@ function PlayClient() {
                                     children: "LOCKED OUT"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 724,
+                                    lineNumber: 712,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1714,13 +1691,13 @@ function PlayClient() {
                                     children: "Not this one. Wait for the next question."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 727,
+                                    lineNumber: 715,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 720,
+                            lineNumber: 708,
                             columnNumber: 15
                         }, this) : bzStep === 'open' || bzStep === 'locked' && me.buzzerStatus === 'idle' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1734,7 +1711,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 731,
+                                    lineNumber: 719,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1753,7 +1730,7 @@ function PlayClient() {
                                     children: "BUZZ"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 734,
+                                    lineNumber: 722,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1764,13 +1741,13 @@ function PlayClient() {
                                     children: bzStep === 'open' ? 'TAP NOW!' : 'TAP TO GET IN LINE'
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 750,
+                                    lineNumber: 738,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 730,
+                            lineNumber: 718,
                             columnNumber: 15
                         }, this) : bzStep === 'locked' && me.buzzerStatus === 'answer' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1784,7 +1761,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 756,
+                                    lineNumber: 744,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1794,7 +1771,7 @@ function PlayClient() {
                                     children: me.code
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 759,
+                                    lineNumber: 747,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1811,7 +1788,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 762,
+                                    lineNumber: 750,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1823,13 +1800,13 @@ function PlayClient() {
                                     children: "SAY THE ANSWER OUT LOUD"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 766,
+                                    lineNumber: 754,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 755,
+                            lineNumber: 743,
                             columnNumber: 15
                         }, this) : bzStep === 'locked' && me.buzzerStatus === 'queue' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1843,7 +1820,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 772,
+                                    lineNumber: 760,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1858,7 +1835,7 @@ function PlayClient() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 775,
+                                    lineNumber: 763,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1870,7 +1847,7 @@ function PlayClient() {
                                     children: ORD[(me.buzzerQueuePos ?? 2) - 1] || `${me.buzzerQueuePos}th`
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 778,
+                                    lineNumber: 766,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1878,13 +1855,13 @@ function PlayClient() {
                                     children: "in line. If they are wrong, it's you."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 781,
+                                    lineNumber: 769,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 771,
+                            lineNumber: 759,
                             columnNumber: 15
                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -1893,7 +1870,7 @@ function PlayClient() {
                                     children: bzStep === 'done' ? 'BUZZER FINAL · DONE' : `BUZZER FINAL · QUESTION ${bz.promptIndex + 1} OF ${bz.totalPrompts}`
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 785,
+                                    lineNumber: 773,
                                     columnNumber: 17
                                 }, this),
                                 bz.awarded?.id === me.id ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -1910,7 +1887,7 @@ function PlayClient() {
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/play/page.tsx",
-                                            lineNumber: 792,
+                                            lineNumber: 780,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1921,13 +1898,13 @@ function PlayClient() {
                                             children: "Correct!"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/play/page.tsx",
-                                            lineNumber: 795,
+                                            lineNumber: 783,
                                             columnNumber: 21
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 791,
+                                    lineNumber: 779,
                                     columnNumber: 19
                                 }, this) : bz.revealedAnswer ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                                     children: [
@@ -1940,7 +1917,7 @@ function PlayClient() {
                                             children: "Answer"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/play/page.tsx",
-                                            lineNumber: 801,
+                                            lineNumber: 789,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1952,13 +1929,13 @@ function PlayClient() {
                                             children: bz.revealedAnswer
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/play/page.tsx",
-                                            lineNumber: 804,
+                                            lineNumber: 792,
                                             columnNumber: 21
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 800,
+                                    lineNumber: 788,
                                     columnNumber: 19
                                 }, this) : null,
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1971,7 +1948,7 @@ function PlayClient() {
                                     children: "Your score"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 809,
+                                    lineNumber: 797,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1982,18 +1959,18 @@ function PlayClient() {
                                     children: me.buzzerScore
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/play/page.tsx",
-                                    lineNumber: 812,
+                                    lineNumber: 800,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/play/page.tsx",
-                            lineNumber: 784,
+                            lineNumber: 772,
                             columnNumber: 15
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 636,
+                        lineNumber: 624,
                         columnNumber: 11
                     }, this) : phase === 'podium' && state ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         className: "card question-card",
@@ -2013,7 +1990,7 @@ function PlayClient() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 825,
+                                        lineNumber: 813,
                                         columnNumber: 19
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2025,7 +2002,7 @@ function PlayClient() {
                                         children: myPodIdx >= 0 ? 'ON THE PODIUM!' : 'PODIUM'
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 828,
+                                        lineNumber: 816,
                                         columnNumber: 19
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2041,7 +2018,7 @@ function PlayClient() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 837,
+                                                        lineNumber: 825,
                                                         columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2049,7 +2026,7 @@ function PlayClient() {
                                                         children: s.held ? '•••' : s.code
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 838,
+                                                        lineNumber: 826,
                                                         columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2060,7 +2037,7 @@ function PlayClient() {
                                                         children: s.held ? 'Hidden' : s.name
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 839,
+                                                        lineNumber: 827,
                                                         columnNumber: 25
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2072,18 +2049,18 @@ function PlayClient() {
                                                         children: bz?.ran ? `${s.buzzerScore} pts` : s.finished ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["formatDurationMs"])(s.finishTimeMs) : `${s.currentIndex}/${s.totalQuestions}`
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/play/page.tsx",
-                                                        lineNumber: 842,
+                                                        lineNumber: 830,
                                                         columnNumber: 25
                                                     }, this)
                                                 ]
                                             }, s.id, true, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 833,
+                                                lineNumber: 821,
                                                 columnNumber: 23
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 831,
+                                        lineNumber: 819,
                                         columnNumber: 19
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2091,19 +2068,19 @@ function PlayClient() {
                                         children: myPodIdx >= 0 ? `P${myPodIdx + 1}. Come up and say hi.` : `You finished P${me.pos} of ${state.playerCount}.`
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 852,
+                                        lineNumber: 840,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 824,
+                                lineNumber: 812,
                                 columnNumber: 17
                             }, this);
                         })()
                     }, void 0, false, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 819,
+                        lineNumber: 807,
                         columnNumber: 11
                     }, this) : /* Chequered flag / finished / DNF */ /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         className: "card question-card",
@@ -2116,7 +2093,7 @@ function PlayClient() {
                                 className: "chequered-bar"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 864,
+                                lineNumber: 852,
                                 columnNumber: 24
                             }, this) : null,
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2127,7 +2104,7 @@ function PlayClient() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 865,
+                                lineNumber: 853,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2140,7 +2117,7 @@ function PlayClient() {
                                 children: me.dnf ? 'DNF' : `P${me.pos}`
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 868,
+                                lineNumber: 856,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2156,7 +2133,7 @@ function PlayClient() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 882,
+                                lineNumber: 870,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2174,7 +2151,7 @@ function PlayClient() {
                                                 children: me.dnf ? 'Answered' : 'Time'
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 887,
+                                                lineNumber: 875,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -2185,13 +2162,13 @@ function PlayClient() {
                                                 children: me.dnf ? `${me.currentIndex}/${me.totalQuestions}` : (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["formatDurationMs"])(me.finishTimeMs)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 890,
+                                                lineNumber: 878,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 886,
+                                        lineNumber: 874,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2206,7 +2183,7 @@ function PlayClient() {
                                                 children: "Pit stops"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 895,
+                                                lineNumber: 883,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -2217,19 +2194,19 @@ function PlayClient() {
                                                 children: me.pitCount
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/play/page.tsx",
-                                                lineNumber: 898,
+                                                lineNumber: 886,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/play/page.tsx",
-                                        lineNumber: 894,
+                                        lineNumber: 882,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 885,
+                                lineNumber: 873,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2237,13 +2214,13 @@ function PlayClient() {
                                 children: phase === 'finished' ? state?.buzzerEnabled && me.pos <= 5 ? 'Top 5! Stay close, the buzzer final is next.' : 'Great drive. Eyes on the podium.' : 'Watch the big screen while the others finish.'
                             }, void 0, false, {
                                 fileName: "[project]/src/app/play/page.tsx",
-                                lineNumber: 903,
+                                lineNumber: 891,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 863,
+                        lineNumber: 851,
                         columnNumber: 11
                     }, this)
                 ]
@@ -2276,7 +2253,7 @@ function PlayPage() {
                     phase: "ready"
                 }, void 0, false, {
                     fileName: "[project]/src/app/play/page.tsx",
-                    lineNumber: 922,
+                    lineNumber: 910,
                     columnNumber: 11
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -2286,28 +2263,28 @@ function PlayPage() {
                         children: "> Connecting to race server..."
                     }, void 0, false, {
                         fileName: "[project]/src/app/play/page.tsx",
-                        lineNumber: 924,
+                        lineNumber: 912,
                         columnNumber: 13
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/play/page.tsx",
-                    lineNumber: 923,
+                    lineNumber: 911,
                     columnNumber: 11
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/play/page.tsx",
-            lineNumber: 921,
+            lineNumber: 909,
             columnNumber: 9
         }, this),
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(PlayClient, {}, void 0, false, {
             fileName: "[project]/src/app/play/page.tsx",
-            lineNumber: 929,
+            lineNumber: 917,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/play/page.tsx",
-        lineNumber: 919,
+        lineNumber: 907,
         columnNumber: 5
     }, this);
 }

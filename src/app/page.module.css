@@ -1,0 +1,66 @@
+.main {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #000;
+}
+
+.wrapper {
+  position: relative;
+}
+
+/* Glow behind the button */
+.glow {
+  position: absolute;
+  inset: -4px;
+  border-radius: 16px;
+  background: linear-gradient(to right, #dc2626, #f97316);
+  opacity: 0.6;
+  filter: blur(16px);
+  transition: opacity 0.3s ease;
+}
+
+.wrapper:hover .glow {
+  opacity: 1;
+}
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 40px;
+  border-radius: 12px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.button:hover {
+  background: #ef4444;
+  transform: scale(1.05);
+}
+
+.button:active {
+  transform: scale(0.95);
+}
+
+.button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.arrow {
+  transition: transform 0.2s ease;
+}
+
+.wrapper:hover .arrow {
+  transform: translateX(4px);
+}

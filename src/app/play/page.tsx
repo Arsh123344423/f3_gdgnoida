@@ -241,19 +241,7 @@ function PlayClient() {
       <F3Header compact phase={phase} driverCode={me?.code || null} />
 
       <main className="phone-shell">
-        <pre style={{ fontSize: 10, opacity: 0.7, whiteSpace: 'pre-wrap', margin: 0 }}>
-  {JSON.stringify({
-    phase,
-    hasState: !!state,
-    hasMe: !!me,
-    q: activeQuestion?.instanceId ?? null,
-    qType: activeQuestion?.type ?? null,
-    idx: me?.currentIndex,
-    total: me?.totalQuestions,
-    inPit: me?.inPit,
-    err: answerError
-  })}
-</pre>
+        
         {state?.broadcastMessage?.text ? (
           <div className="broadcast-banner">
             <span className="broadcast-tag">Race control</span>
