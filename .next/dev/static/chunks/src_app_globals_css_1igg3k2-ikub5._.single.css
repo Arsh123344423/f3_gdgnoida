@@ -1393,6 +1393,13 @@ button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible
   display: block;
 }
 
+.diagram-box img {
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .options-stack {
   flex-direction: column;
   gap: 10px;

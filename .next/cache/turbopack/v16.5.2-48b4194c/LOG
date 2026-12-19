@@ -265,3 +265,28 @@ FAM | META SEQ | SST SEQ         | RANGE
   3 | 00000125 | 00000122 SST    |  [======================================================================================]            | 02fcff6f7275bfe1-e28c5ea2eef4be79 (0 MiB, fresh, 268 bytes, 18 entries, 9 tombstones)
   1 | 00000126 | 00000120 SST    | [==================================================================================================] | 0011270fc2c29aaa-ff5942b677439cec (0 MiB, fresh, 233696 bytes, 322 entries, 9 tombstones)
   2 | 00000127 | 00000121 SST    | [==================================================================================================] | 00956a605b8a3dad-fe95effc10c61b85 (0 MiB, fresh, 189796 bytes, 119 entries, 9 tombstones)
+Time 2026-12-19T02:09:16.175760509Z
+Commit 00000135 706 keys in 3ms 702µs 38ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000132 | 00000131 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  3 | 00000133 | 00000130 SST    |       [========================================================================================]     | 0fd78f740c7cd8da-f334a63f1ec986d6 (0 MiB, fresh, 190 bytes, 12 entries, 6 tombstones)
+  2 | 00000134 | 00000129 SST    | [==================================================================================================] | 004cebde27dbe64a-ff38e2c5d196dd34 (0 MiB, fresh, 495006 bytes, 159 entries, 6 tombstones)
+  1 | 00000135 | 00000128 SST    | [==================================================================================================] | 000484ce92df92ac-ffe6575c6f6ebc8b (0 MiB, fresh, 282627 bytes, 534 entries, 6 tombstones)
+Time 2026-12-19T02:15:07.019546423Z
+Commit 00000141 282 keys in 6ms 466µs 411ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000139 | 00000138 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  1 | 00000140 | 00000136 SST    | [==================================================================================================] | 004cebde27dbe64a-ff5942b677439cec (0 MiB, fresh, 215874 bytes, 219 entries, 0 tombstones)
+  2 | 00000141 | 00000137 SST    | [==================================================================================================] | 004cebde27dbe64a-ff38e2c5d196dd34 (0 MiB, fresh, 202068 bytes, 62 entries, 0 tombstones)
+Time 2026-12-19T02:18:33.920607987Z
+Commit 00000147 228 keys in 3ms 596µs 2ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000145 | 00000144 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  2 | 00000146 | 00000143 SST    | [==================================================================================================] | 004cebde27dbe64a-ff38e2c5d196dd34 (0 MiB, fresh, 204411 bytes, 61 entries, 0 tombstones)
+  1 | 00000147 | 00000142 SST    | [==================================================================================================] | 004cebde27dbe64a-ff5942b677439cec (0 MiB, fresh, 211167 bytes, 166 entries, 0 tombstones)
+Time 2026-12-19T02:20:43.916774827Z
+Commit 00000153 99 keys in 2ms 688µs 175ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000151 | 00000150 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  1 | 00000152 | 00000148 SST    | [================================================================================================]   | 0067bc9b9e78cfca-f8e995663a909bda (0 MiB, fresh, 182090 bytes, 95 entries, 0 tombstones)
+  2 | 00000153 | 00000149 SST    |                                               [==============================================]       | 76ac2c0db223ea06-f077efe56ff11e15 (0 MiB, fresh, 20977 bytes, 3 entries, 0 tombstones)

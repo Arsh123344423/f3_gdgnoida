@@ -546,6 +546,10 @@ function sanitizeQuestionForPlayer(
   if (q.type === 'picture' && q.svg) {
     base.svg = q.svg;
   }
+  if (q.type === 'picture' && q.image) {
+    base.image = q.image;
+    base.imageAlt = q.imageAlt;
+  }
   if (q.type === 'order' && q.shuffledItems && q.items) {
     base.shuffledItems = q.shuffledItems.map((entry, idx) => ({
       displayIndex: idx,

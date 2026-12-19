@@ -540,7 +540,14 @@ function PlayClient() {
                 </div>
                 <h2 className="q-prompt">{activeQuestion.prompt}</h2>
 
-                {activeQuestion.type === 'picture' && activeQuestion.svg ? (
+                {activeQuestion.type === 'picture' && activeQuestion.image ? (
+                  <div className="diagram-box">
+                    <img
+                      src={activeQuestion.image}
+                      alt={activeQuestion.imageAlt || activeQuestion.prompt}
+                    />
+                  </div>
+                ) : activeQuestion.type === 'picture' && activeQuestion.svg ? (
                   <div
                     className="diagram-box"
                     dangerouslySetInnerHTML={{ __html: activeQuestion.svg }}

@@ -64,6 +64,8 @@ export interface SanitizedQuestion {
   type: LapKind;
   prompt: string;
   svg?: string;
+  image?: string;
+  imageAlt?: string;
   options?: string[];
   eliminatedOptions?: number[];
   shuffledItems?: ShuffledOrderItem[];
